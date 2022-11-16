@@ -3,7 +3,7 @@
 
 
 
-html:
+#### 1️⃣ html:
 
 ```html
 <!DOCTYPE html>
@@ -38,7 +38,7 @@ html:
 
 
 
-CSS: 
+#### 2️⃣ CSS: 
 
 ```css
 * {
@@ -75,7 +75,7 @@ body {
 
 
 
-Js : 
+#### 3️⃣ Js : 
 
 ```js
 
@@ -110,6 +110,8 @@ solution2.onclick = function () {
 
 
 structur basique d'un fichier avec barba: 
+
+#### 1️⃣ HTML
 
 ```html
 <!DOCTYPE html>
@@ -172,7 +174,7 @@ structur basique d'un fichier avec barba:
 
 
 
-CSS: 
+#### 2️⃣ CSS: 
 
 ```css
 /*barba ne demande pas de css, ce code sert à faire l'animation de chargement*/
@@ -193,7 +195,7 @@ CSS:
 
 
 
-javascript: 
+#### 3️⃣ javascript: 
 
 ```js
 /**
@@ -224,6 +226,6 @@ en résumé:
 
 HTML: 
 
-**<body data-barba="wrapper">** = animation de transition
+**body data-barba="wrapper"** = animation de transition
 
- **<span data-barba="container" data-barba-namespace="home">** = contient le code qui va changer de page en page
+ **span data-barba="container" data-barba-namespace="home"** = contient le code qui va changer de page en page
