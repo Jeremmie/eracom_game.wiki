@@ -123,52 +123,18 @@ structur basique d'un fichier avec barba:
     <title>acceuil</title>
 </head>
 
-<body data-barba="wrapper">	<!-- <wrapper = animation pour la transition> -->
+<body data-barba="wrapper">
+  <!-- put here content that will not change
+  between your pages, like <header> or <nav> -->
 
-    <div class="cont-bandes">
-        <div class="bande"></div>
-        <div class="bande"></div>
-        <div class="bande"></div>
-        <div class="bande"></div>
-        <div class="bande"></div>
-        <div class="bande"></div>
-        <div class="bande"></div>
-        <div class="bande"></div>
-        <div class="bande"></div>
-        <div class="bande"></div>
-    </div>
-    <div class="wipe-transition"></div>
+  <main data-barba="container" data-barba-namespace="home">
+    <!-- put here the content you wish to change
+    between your pages, like your main content <h1> or <p> -->
+  </main>
 
-
-    <header>
-
-<!--<contenu normal du header> -->
-      
-    </header>
-
-
-
-    <span data-barba="container" data-barba-namespace="home">	<!--<container est la partie qui va se charger> -->
-
-        <div class="acceuil">
-
-                <h1 class="acceuil_titre_h1">TITRE
-                </h1>
-          
-          <!--<contenu du site ex: mini jeu de julien> -->
-
-        </div>
-
-
-    <footer>
-        <!--<footer> -->
-    </footer>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.4.1/gsap.min.js"></script>
-    <script src="https://unpkg.com/@barba/core"></script> <!--<script pour charger barba> -->
-
-
+  <!-- put here content that will not change
+  between your pages, like <footer> -->
 </body>
-
 </html>
 ```
 
