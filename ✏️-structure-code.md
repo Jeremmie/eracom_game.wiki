@@ -1,5 +1,4 @@
-# ERACOM GAME
-
+# COMMENT CODER LES CHOIX
 - structure code choix
 
 
